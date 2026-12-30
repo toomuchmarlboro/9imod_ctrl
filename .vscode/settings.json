@@ -1,0 +1,16 @@
+{
+    "cmake.sourceDirectory": "C:/Users/LENOVO THINKPAD T14/Documents/9imod_ctrl/firmware",
+    "idf.currentSetup": "C:\\esp\\v6.1.1\\esp-idf",
+    "clangd.path": "C:\\Espressif\\tools\\esp-clangd\\esp-21.1.3_20260408\\esp-clangd\\bin\\clangd.exe",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=c:\\Users\\LENOVO THINKPAD T14\\Documents\\9imod_ctrl\\build"
+    ],
+    "idf.openOcdConfigs": [
+      "board/esp32p4-builtin.cfg"
+    ],
+    "idf.customExtraVars": {},
+    "idf.port": "COM8",
+    "idf.flashType": "JTAG"
+}

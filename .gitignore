@@ -1,0 +1,6 @@
+firmware/build/
+firmware/managed_components/
+firmware/sdkconfig
+firmware/.vscode/settings.json
+*.pyc
+.cache/
